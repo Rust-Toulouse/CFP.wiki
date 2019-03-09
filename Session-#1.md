@@ -23,7 +23,7 @@ L'objectif de cette présentation est de vous faire toucher du doigt les différ
 
 # La vie en Rust
 
-Simon Chemouil @simach
+par Simon Chemouil @simach
 
 Faut-il se mettre à Rust ? La même question se pose à chaque fois qu'un langage atteint la masse critique qui permet à son nom de parvenir jusqu'à nos oreilles... mais il est difficile de déterminer si le jeu en vaut la chandelle.
 
