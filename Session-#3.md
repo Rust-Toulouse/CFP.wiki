@@ -4,7 +4,7 @@ La présentation sera accessible à des programmeurs de tous niveaux.
 
 L'événement sera limité à 80 places et hébergé à l'espace HarryCow en centre-ville. Il débutera à 19h précises et se terminera vers 21h. Les places seront réservées aux inscrits sur Meetup: même si l'événement semble complet, n'hésitez pas à vous inscrire sur la liste d'attente, il y aura probablement des désistements le jour J, ou bien nous verrons s'il est possible d'ajouter quelques places.
 
-## Rust et WebAssembly
+# Rust et WebAssembly
 Par Nicolas Decoster
 @nnodot
 
